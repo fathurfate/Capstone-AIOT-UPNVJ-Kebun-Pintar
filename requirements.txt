@@ -1,0 +1,4 @@
+gradio>=5
+mcp>=1.2
+requests
+python-dotenv

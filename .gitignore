@@ -1,0 +1,12 @@
+# Rahasia - jangan di-commit
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Database simulasi dibuat ulang lewat: python seed_db.py
+data/kebun.db
+
+.DS_Store
